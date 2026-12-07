@@ -1,0 +1,19 @@
+
+scikit-learn==1.9.1
+pandas==3.1.0
+numpy==2.5.4
+joblib==1.6.0
+streamlit==1.68.0
+
+Climate Risk and Health Prediction/
+│
+├── App.py
+├── requirements.txt
+├── Climate Risk and Health Prediction Capstone.ipynb
+├── submission.csv
+│
+└── artifacts/
+    ├── climate_model.joblib
+    ├── preprocessor.joblib
+    ├── feature_columns.joblib
+    └── location_options.joblib
